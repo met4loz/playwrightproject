@@ -19,6 +19,7 @@ def run(playwright: Playwright) -> None:
     page.get_by_role("textbox", name="Input: Date").fill("1991-01-01")
     page.get_by_role("button", name="Display Inputs").click()
     print("done")
+    test
 
     # ---------------------
     context.close()
